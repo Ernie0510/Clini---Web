@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Clini Centro de Salud</title>
+  <meta name="description" content="Clini Centro de Salud — Medicina general, medicina estética y centro odontológico."/>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <style>
+    :root{
+      --cafe:#7A4E2A;
+      --rosa:#F7CADA;
+      --gris:#F2F2F2;
+      --blanco:#FFFFFF;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+      color:#333; background:var(--gris);
+    }
+    header{
+      background:var(--cafe); color:var(--blanco); padding:28px 20px; text-align:center;
+    }
+
+    .brand{display:flex; gap:12px; align-items:center; justify-content:center; flex-wrap:wrap}
+    .brand img{width:56px; height:56px}
+    .brand h1{margin:0; font-size:28px; letter-spacing:0.5px}
+    header p{margin:6px 0 0; opacity:.9}
+    .tag{display:inline-block; margin-top:10px; background:var(--rosa); color:#5a3a22; padding:6px 12px; border-radius:999px; font-weight:600}
+
+    nav{
+      background:var(--blanco); display:flex; gap:10px; flex-wrap:wrap; justify-content:center; padding:10px 16px; border-bottom:1px solid #e9e9e9;
+    }
+    nav a{
+      text-decoration:none; color:var(--cafe); font-weight:600; padding:8px 12px; border-radius:10px;
+    }
+    nav a:hover{background:var(--rosa)}
+    .wrap{max-width:980px; margin:24px auto; padding:0 16px}
+    .grid{
+      display:grid; grid-template-columns:repeat(auto-fit, minmax(260px,1fr)); gap:18px;
+    }
+    .card{
+      background:var(--blanco); border:1px solid #eee; border-radius:16px; padding:18px; box-shadow:0 2px 10px rgba(0,0,0,.04);
+    }
+    .card h3{margin-top:0; color:var(--cafe)}
+    .btn{
+      display:inline-block; margin-top:8px; padding:10px 14px; border-radius:10px; background:var(--cafe); color:var(--blanco); text-decoration:none; font-weight:600;
+    }
+    .btn.alt{background:var(--rosa); color:#5a3a22}
+    footer{
+      text-align:center; color:#67452b; padding:28px 16px; margin-top:24px;
+    }
+
+    /* Simple responsive hero */
+    .hero{max-width:900px; margin:0 auto; padding:10px 16px;}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="hero">
+      <div class="brand">
+        <img src="assets/logo.svg" alt="Logo Clini" />
+        <div>
+          <h1>Clini Centro de Salud</h1>
+          <p>Cuidamos tu salud, realzamos tu belleza, protegemos tu sonrisa.</p>
+        </div>
+      </div>
+      <span class="tag">Medicina general · Estética · Odontología</span>
+    </div>
+  </header>
+
+  <nav>
+    <a href="#general">Medicina general</a>
+    <a href="#estetica">Medicina estética</a>
+    <a href="#odontologia">Centro odontológico</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <main class="wrap">
+    <section class="grid">
+      <article id="general" class="card">
+        <h3>Medicina general</h3>
+        <p>Consultas, diagnóstico y seguimiento integral para ti y tu familia.</p>
+        <a class="btn" href="#contacto">Agendar cita</a>
+      </article>
+
+      <article id="estetica" class="card">
+        <h3>Medicina estética</h3>
+        <p>Tratamientos faciales y corporales seguros para realzar tu belleza.</p>
+        <a class="btn alt" href="#contacto">Conocer más</a>
+      </article>
+
+      <article id="odontologia" class="card">
+        <h3>Centro odontológico</h3>
+        <p>Odontología general y estética para una sonrisa sana y hermosa.</p>
+        <a class="btn" href="#contacto">Pedir valoración</a>
+      </article>
+    </section>
+
+    <section id="contacto" class="card" style="margin-top:18px">
+      <h3>Contacto</h3>
+      <p><strong>Tel.:</strong> (XXX) XXX-XXXX</p>
+      <p><strong>Dirección:</strong> Calle y ciudad</p>
+      <p><strong>Horario:</strong> Lun–Sáb 9:00–18:00</p>
+      <p>Escríbenos: <a href="mailto:info@clini.example">info@clini.example</a></p>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> Clini Centro de Salud
+  </footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear()</script>
+</body>
+</html>
